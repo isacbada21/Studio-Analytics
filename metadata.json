@@ -1,0 +1,6 @@
+{
+  "name": "Studio Analytics",
+  "description": "Painel centralizado de métricas para criação de conteúdo e marketing de afiliados (Instagram, TikTok, YouTube e Shopee) com SQLite e API local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
